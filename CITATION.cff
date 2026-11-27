@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these tables, please cite this dataset and credit the original Cox study and the Falkner transcription when applicable."
+type: dataset
+title: "Historical Figures: Personality Atlas and Cox 1926"
+authors:
+  - name: FermatMind
+version: "1.0.0"
+date-released: "2026-11-27"
+repository-code: "https://github.com/fermatmind/historical-figures-personality-cox1926-dataset"
+url: "https://fermatmind.com/en/tests/explore/global-history-quiz/personality-atlas"
+license: CC-BY-4.0
+references:
+  - type: book
+    title: "The Early Mental Traits of Three Hundred Geniuses"
+    authors:
+      - family-names: Cox
+        given-names: Catharine Morris
+    publisher:
+      name: Stanford University Press
+    year: 1926
+    url: "https://archive.org/download/geneticstudiesof0002cath_c2h2/geneticstudiesof0002cath_c2h2.pdf#page=95"
+  - type: data
+    title: "The IQs of 301 geniuses: Cox’s 1926 estimates, in full"
+    authors:
+      - family-names: Falkner
+        given-names: Leon
+        affiliation: IQ Metrics Research
+    version: "2026.10"
+    url: "https://iqmetrics.org/research/iq-of-historical-geniuses/"
+    license: CC-BY-4.0
