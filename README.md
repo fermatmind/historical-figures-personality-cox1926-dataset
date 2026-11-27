@@ -1,5 +1,7 @@
 # Historical Figures: Personality Atlas and Cox 1926
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24574554.svg)](https://doi.org/10.5281/zenodo.24574554)
+
 This release contains two related tables, each available as UTF-8 CSV and JSON. The first records editorial personality readings of historical figures. The second preserves the rated rows in FermatMind’s edition of Cox’s historical estimates. Join on `person_id` to trace the overlap. Treat both tables as curated source material for descriptive analysis.
 
 Repository owner: [`fermatmind`](https://github.com/fermatmind). Version: **1.0.0**.
@@ -89,6 +91,8 @@ Production snapshot verified on 2026-11-26. The four public downloads matched Fe
 
 ## Cite
 
+Version 1.0.0 is archived at [Zenodo](https://doi.org/10.5281/zenodo.24574554) ([record](https://zenodo.org/records/24574554)). This is the version DOI for the five deposited data/checksum files.
+
 Use [CITATION.cff](CITATION.cff) for machine-readable metadata. Credit both the original Cox study and the Falkner transcription when using the Cox table.
 
 ```bibtex
@@ -97,7 +101,9 @@ Use [CITATION.cff](CITATION.cff) for machine-readable metadata. Credit both the 
   title        = {Historical Figures: Personality Atlas and Cox 1926},
   year         = {2026},
   howpublished = {Dataset, version 1.0.0},
-  url          = {https://fermatmind.com/en/tests/explore/global-history-quiz/personality-atlas}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24574554},
+  url          = {https://doi.org/10.5281/zenodo.24574554}
 }
 @book{cox_early_mental_traits_1926,
   author    = {Cox, Catharine Morris},

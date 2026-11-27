@@ -5,9 +5,10 @@ title: "Historical Figures: Personality Atlas and Cox 1926"
 authors:
   - name: FermatMind
 version: "1.0.0"
+doi: "10.5281/zenodo.24574554"
 date-released: "2026-11-27"
 repository-code: "https://github.com/fermatmind/historical-figures-personality-cox1926-dataset"
-url: "https://fermatmind.com/en/tests/explore/global-history-quiz/personality-atlas"
+url: "https://zenodo.org/records/24574554"
 license: CC-BY-4.0
 references:
   - type: book
