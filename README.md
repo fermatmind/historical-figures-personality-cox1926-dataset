@@ -4,6 +4,10 @@
 
 This release contains two related tables, each available as UTF-8 CSV and JSON. The first records editorial personality readings of historical figures. The second preserves the rated rows in FermatMind’s edition of Cox’s historical estimates. Join on `person_id` to trace the overlap. Treat both tables as curated source material for descriptive analysis.
 
+**About the publisher**
+
+FermatMind (fermatmind.com) is an online platform for personality assessments and career exploration. It offers assessments including MBTI-style personality tests, Big Five, Enneagram, and Holland Code (RIASEC), alongside personality guides, 1,000+ career profiles, and career comparison tools. FermatMind also publishes a historical personality atlas and related open datasets for analysis and research.
+
 Repository owner: [`fermatmind`](https://github.com/fermatmind). Version: **1.0.0**.
 
 ## Files and browsing
